@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,6 +8,8 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import { siteUrl } from "@/constants/data";
 import { professionalServiceSchema } from "@/lib/schema";
 import "./globals.css";
+
+const analyticsId = "G-DTRHWMZ5ER";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -90,6 +93,31 @@ export default function RootLayout({
         <Footer />
         <WhatsAppButton />
         <Analytics />
+        {process.env.NODE_ENV === "production" && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(analyticsId)}`}
+            />
+            <Script id="google-analytics">
+              {`
+                if (location.hostname === new URL(${JSON.stringify(siteUrl)}).hostname) {
+                window.dataLayer = window.dataLayer || [];
+                window.gtag = function () { window.dataLayer.push(arguments); };
+                window.gtag('js', new Date());
+                window.gtag('config', ${JSON.stringify(analyticsId)}, {
+                  allow_google_signals: false,
+                  allow_ad_personalization_signals: false
+                });
+                document.addEventListener('click', function (event) {
+                  if (event.target instanceof Element && event.target.closest('a[href^="https://wa.me/"]')) {
+                    window.gtag('event', 'contact_whatsapp_click');
+                  }
+                }, { capture: true });
+                }
+              `}
+            </Script>
+          </>
+        )}
       </body>
     </html>
   );
