@@ -11,14 +11,14 @@ const CTA = dynamic(() => import("@/components/CTA"));
 
 export const metadata: Metadata = {
   // No "| JomBina" — layout.tsx applies the "%s | JomBina Digital" template.
-  title: "Services — Websites, Online Stores & Web Systems",
+  title: "Servis Bina Website untuk Bisnes Malaysia",
   description:
-    "Business websites, landing pages, online stores with payments, and custom web systems. Each service shown with real projects we have built and shipped.",
+    "Servis bina website untuk bisnes di Malaysia. Lihat pakej landing page, website syarikat, kedai online dan sistem web, serta contoh projek sebenar JomBina.",
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Services | JomBina",
+    title: "Servis Bina Website untuk Bisnes Malaysia | JomBina Digital",
     description:
-      "Business websites, online stores and custom web systems — each backed by real work, not stock promises.",
+      "Lihat jenis website yang JomBina bina, harga pakej dan projek sebenar untuk bisnes.",
   },
 };
 
@@ -26,7 +26,7 @@ export default function ServicesPage() {
   return (
     <main className="min-h-screen bg-white">
       {/* Hero Header */}
-      <header className="relative border-b border-zinc-200 bg-zinc-50 pt-28 pb-16 md:px-12 md:pt-40 md:pb-28">
+      <header lang="ms" className="relative border-b border-zinc-200 bg-zinc-50 pt-28 pb-16 md:px-12 md:pt-40 md:pb-28">
         <div
           className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
           style={{
@@ -42,20 +42,21 @@ export default function ServicesPage() {
               href="/"
               className="mb-8 inline-flex items-center gap-2 text-xs font-bold tracking-widest text-zinc-400 uppercase transition-colors hover:text-zinc-950 md:mb-12"
             >
-              <ArrowLeft className="h-4 w-4" /> Back to Home
+              <ArrowLeft className="h-4 w-4" /> Laman Utama
             </Link>
 
             <div className="max-w-4xl">
               <p className="mb-6 font-mono text-xs tracking-widest text-zinc-400 uppercase">
-                What We Do
+                Website untuk bisnes
               </p>
               <h1 className="mb-8 text-5xl leading-[0.9] font-semibold tracking-tighter text-zinc-950 md:text-7xl lg:text-8xl">
-                SERVICES
+                Servis Bina Website untuk Bisnes di Malaysia
                 <span className="text-orange-600">.</span>
               </h1>
               <p className="max-w-2xl text-xl leading-relaxed text-zinc-600 md:text-2xl">
-                From a single landing page to a system built around how your business actually runs.
-                Every service below is shown with work we have already shipped.
+                JomBina bina landing page, website syarikat, kedai online dengan pembayaran
+                dan sistem web tersuai. Lihat contoh projek di bawah untuk pilih jenis
+                website yang sesuai dengan cara bisnes anda beroperasi.
               </p>
             </div>
           </FadeIn>
@@ -103,7 +104,7 @@ export default function ServicesPage() {
                         href="/contact"
                         className="group inline-flex items-center gap-3 text-xs font-bold tracking-widest text-zinc-950 uppercase transition-colors hover:text-orange-600"
                       >
-                        Ask About This
+                        Minta Sebut Harga
                         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                       </Link>
                     </div>
@@ -112,7 +113,7 @@ export default function ServicesPage() {
                       {examples.length > 0 ? (
                         <>
                           <p className="mb-6 font-mono text-xs tracking-widest text-zinc-400 uppercase">
-                            Work We Have Shipped
+                            Contoh Projek
                           </p>
                           <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
                             {examples.map((project) => (
@@ -145,9 +146,8 @@ export default function ServicesPage() {
                         // sold on its own, so there is no portfolio to show.
                         <div className="flex h-full flex-col justify-center border border-zinc-200 bg-zinc-50 p-8 md:p-12">
                           <p className="text-lg leading-relaxed text-zinc-600">
-                            This one comes bundled with every project we take on rather than as a
-                            standalone job — the domain, hosting, email and analytics are set up and
-                            handed over as part of the build.
+                            Kami bantu sediakan domain, hosting, e-mel dan analitik sebagai sebahagian
+                            daripada projek, kemudian serahkan akses kepada anda.
                           </p>
                         </div>
                       )}
@@ -165,18 +165,18 @@ export default function ServicesPage() {
         <div className="mx-auto flex max-w-[1400px] flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <div className="max-w-xl">
             <h2 className="mb-4 text-3xl font-semibold tracking-tighter text-zinc-950 md:text-5xl">
-              Wondering what it costs?
+              Berapa harga buat website?
             </h2>
             <p className="text-lg leading-relaxed text-zinc-500">
-              Packages start at RM199 for a landing page. Everything is listed openly, with no
-              quote-only pricing.
+              Pakej landing page bermula RM199. Semak harga dan skop setiap pakej
+              untuk pilih yang sesuai dengan keperluan bisnes anda.
             </p>
           </div>
           <Link
             href="/pricing"
             className="group inline-flex items-center gap-3 bg-zinc-950 px-10 py-5 text-xs font-bold tracking-widest text-white uppercase transition-colors hover:bg-orange-600"
           >
-            See Packages
+            Lihat Pakej dan Harga
             <ArrowUpRight className="h-4 w-4 transition-transform group-hover:rotate-45" />
           </Link>
         </div>
