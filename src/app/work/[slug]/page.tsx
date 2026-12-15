@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { FadeIn } from "@/components/FadeIn";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
@@ -11,7 +12,9 @@ export function generateStaticParams() {
   }));
 }
 
-export async function generateMetadata(props: { params: Promise<{ slug: string }> }) {
+export async function generateMetadata(props: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
   const params = await props.params;
   const project = projectsData.find((p) => p.slug === params.slug);
 
@@ -25,6 +28,7 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
     // layout.tsx applies the "%s | JomBina Digital" template — no suffix here.
     title: `${project.title} - Case Study`,
     description: project.desc,
+    alternates: { canonical: `/work/${project.slug}` },
     openGraph: {
       title: `${project.title} | Case Study by JomBina`,
       description: project.desc,
