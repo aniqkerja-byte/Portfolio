@@ -1,6 +1,6 @@
 // Canonical origin — single source of truth for metadataBase, sitemap,
 // robots and JSON-LD. No trailing slash.
-export const siteUrl = "https://jombina.site";
+export const siteUrl = "https://www.jombina.site";
 
 // Contact info — single source of truth.
 // Swap `whatsappNumber` to the real number (digits only, with country code,
