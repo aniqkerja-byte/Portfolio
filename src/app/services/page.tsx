@@ -57,6 +57,20 @@ export default function ServicesPage() {
                 We build landing pages, company websites, online stores and custom web systems.
                 Browse real projects below to see which service fits your business.
               </p>
+              <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 bg-zinc-950 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-orange-600"
+                >
+                  Request a Quote <ArrowRight className="h-4 w-4" />
+                </Link>
+                <Link
+                  href="/pricing"
+                  className="text-sm font-semibold text-zinc-950 underline underline-offset-4 transition-colors hover:text-orange-600"
+                >
+                  Compare Website Packages
+                </Link>
+              </div>
             </div>
           </FadeIn>
         </div>
@@ -130,11 +144,11 @@ export default function ServicesPage() {
                                     className="object-contain transition-transform duration-700 group-hover:scale-105"
                                   />
                                 </div>
-                                <p className="mt-3 truncate text-sm font-semibold tracking-tight text-zinc-950">
+                                <p className="mt-3 text-sm font-semibold tracking-tight text-zinc-950">
                                   {project.title}
                                 </p>
-                                <p className="mt-1 font-mono text-xs text-zinc-400">
-                                  {project.year}
+                                <p className="mt-2 text-xs leading-relaxed text-zinc-600">
+                                  {project.desc}
                                 </p>
                               </Link>
                             ))}
