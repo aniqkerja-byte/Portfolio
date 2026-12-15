@@ -52,7 +52,7 @@ export const projectsData: Project[] = [
   },
   {
     slug: "program-bangnaih",
-    title: "Program Bangnaih (30 Hari Turun Lemak)",
+    title: "Program Bangnaih (30-Day Fat-Loss Program)",
     category: "Landing Page",
     year: "2026",
     desc: "A high-converting Malay-language sales landing page for Academy Kekingan's 30-day fat-loss ebook and workout program, complete with tiered packages and guided checkout.",
@@ -91,9 +91,9 @@ export const projectsData: Project[] = [
     year: "2026",
     desc: "A Malay-language budget checker a Perodua sales advisor runs live on TikTok — enter a net monthly salary and it scores every model and variant as affordable or not.",
     challenge:
-      'The advisor worked instalments out in an Excel sheet during live sessions. It was unreadable on a phone screen, viewers could not follow the maths, and every "boleh afford tak?" in the comments had to be answered by hand, one at a time.',
+      'The advisor worked instalments out in an Excel sheet during live sessions. It was unreadable on a phone screen, viewers could not follow the maths, and the advisor had to answer each affordability question in the comments by hand.',
     solution:
-      "We built a screen-first checker in Malay: it turns net salary into a safe monthly budget, then marks all six models Lulus or Belum sesuai down to the variant, with tenure and down payment adjustable mid-stream and the advisor's number on screen throughout.",
+      "We built a screen-first checker in Malay: it turns net salary into a safe monthly budget, then shows which variants across all six models fit that budget. The advisor can adjust the loan term and down payment during the livestream, and their phone number stays on screen.",
     results: [
       "Excel Sheet Retired",
       "All Six Models Scored At Once",
