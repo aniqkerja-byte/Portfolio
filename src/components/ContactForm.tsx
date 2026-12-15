@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState } from "react";
+import { useActionState, useEffect, useRef } from "react";
 import { Mail, MapPin, MessageCircle, ArrowRight, CheckCircle2, AlertCircle } from "lucide-react";
 import { FadeIn } from "@/components/FadeIn";
 import { sendContactEmail, type ContactState } from "@/app/contact/actions";
@@ -15,6 +15,17 @@ const INITIAL_STATE: ContactState = { status: "idle", message: "" };
  */
 export default function ContactForm() {
   const [state, formAction, isPending] = useActionState(sendContactEmail, INITIAL_STATE);
+  const leadTracked = useRef(false);
+
+  useEffect(() => {
+    if (state.status !== "success" || leadTracked.current) return;
+
+    leadTracked.current = true;
+    const analyticsWindow = window as Window & {
+      gtag?: (command: "event", eventName: "generate_lead") => void;
+    };
+    analyticsWindow.gtag?.("event", "generate_lead");
+  }, [state.status]);
 
   return (
     <div className="min-h-screen bg-white pt-32 pb-20">
