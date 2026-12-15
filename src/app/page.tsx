@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Hero from "@/components/Hero";
 import ClientLogos from "@/components/ClientLogos";
@@ -17,6 +18,10 @@ const CTA = dynamic(() => import("@/components/CTA"));
 //
 // Clients (tech marquee), WhyUs and Scale were deleted outright — see git
 // history if any of that copy is ever wanted back.
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (
