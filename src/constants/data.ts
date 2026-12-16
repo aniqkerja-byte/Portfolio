@@ -7,9 +7,9 @@ export const siteUrl = "https://www.jombina.site";
 // no '+', no spaces, no dashes — wa.me format).
 export const contactInfo = {
   email: "jombina.site@gmail.com",
-  phoneDisplay: "+60 11-2418 7824",
-  phoneTel: "+601124187824", // tel: link format
-  whatsappNumber: "601124187824", // wa.me format (no '+', no spaces)
+  phoneDisplay: "+60 19-467 8912",
+  phoneTel: "+60194678912", // tel: link format
+  whatsappNumber: "60194678912", // wa.me format (no '+', no spaces)
   whatsappGreeting: "Hi JomBina, I'd like to ask about your website service for my business.",
 };
 
